@@ -1,9 +1,9 @@
-MONGODB_HOST: mongodb-{{ env }}.daws86s.fun # mongodb-dev.daws86s.fun
-REDIS_HOST: redis-{{ env }}.daws86s.fun
-CATALOGUE_HOST: catalogue.backend-alb-{{ env }}.daws86s.fun
-CART_HOST: cart.backend-alb-{{ env }}.daws86s.fun
-USER_HOST: user.backend-alb-{{ env }}.daws86s.fun
-RABBITMQ_HOST: rabbitmq-{{ env }}.daws86s.fun
-MYSQL_HOST: mysql-{{ env }}.daws86s.fun
-SHIPPING_HOST: shipping.backend-alb-{{ env }}.daws86s.fun
-PAYMENT_HOST: payment.backend-alb-{{ env }}.daws86s.fun
+MONGODB_HOST: mongodb-{{ env }}.shivv-aws.fun # mongodb-dev.shivv-aws.fun
+REDIS_HOST: redis-{{ env }}.shivv-aws.fun
+CATALOGUE_HOST: catalogue.backend-alb-{{ env }}.shivv-aws.fun
+CART_HOST: cart.backend-alb-{{ env }}.shivv-aws.fun
+USER_HOST: user.backend-alb-{{ env }}.shivv-aws.fun
+RABBITMQ_HOST: rabbitmq-{{ env }}.shivv-aws.fun
+MYSQL_HOST: mysql-{{ env }}.shivv-aws.fun
+SHIPPING_HOST: shipping.backend-alb-{{ env }}.shivv-aws.fun
+PAYMENT_HOST: payment.backend-alb-{{ env }}.shivv-aws.fun
